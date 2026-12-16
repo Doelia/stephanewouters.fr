@@ -1,0 +1,13 @@
+services:
+  app:
+    ports:
+     - 7003:80
+    image: doelia/portfolio:main
+    environment:
+      VIRTUAL_HOST: stephanewouters.fr
+    restart: always
+    
+networks:
+  default:
+    name: http_public
+    external: true
