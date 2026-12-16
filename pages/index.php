@@ -114,20 +114,14 @@
                 <div class="m-3 border-start border-gray ps-3 pb-1">
                     <ul class="list-unstyled d-flex flex-column gap-1 mb-0">
                         <li>
-                            <span class="fst-italic fw-light">2023 -</span>
-                            <turtle-trigger-popper turtle-type="ants">
-                                <a href="https://ants.doelia.fr" class="text-hover-animated text-body fw-bold">Ants simulator</a>
-                            </turtle-trigger-popper>
+                            <span class="fst-italic fw-light">2024 -</span>
+                            <a href="https://surfwavearchive.doelia.fr/" class="text-hover-animated text-body fw-bold">Surf Wave Archive</a>
+                            <span class="fst-italic fw-light">Find the best surf spot</span>
                         </li>
                         <li>
                             <span class="fst-italic fw-light">2023 -</span>
                             <a href="https://stephanewouters.fr/pk/" class="text-hover-animated text-body fw-bold">Progress Knight: Remastered</a>
                             <span class="fst-italic fw-light">Mobile IDLE game</span>
-                        </li>
-                        <li>
-                            <span class="fst-italic fw-light">2022 -</span>
-                            <a href="https://playthatmap.net" class="text-hover-animated text-body fw-bold">PlayThatMap</a>
-                            <span class="fst-italic fw-light">Minecraft map hosting service</span>
                         </li>
                         <li>
                             <span class="fst-italic fw-light">2022 -</span>
@@ -156,18 +150,18 @@
                         <span class="text-uppercase opacity-75 small">Favorite stack</span>
                         <div>
                             <span class="fw-bold me-1">Backend</span>
-                            <span class="fst-italic fw-light">Docker, Symfony, PostgreSQL, Mercure.rocks</span>
+                            <span class="fst-italic fw-light">Symfony, PostgreSQL, Docker</span>
                         </div>
                         <div>
                             <span class="fw-bold me-1">Front-end</span>
-                            <span class="fst-italic fw-light">React, React native, Bootstrap</span>
+                            <span class="fst-italic fw-light">React, React native, TailwindCSS</span>
                         </div>
                     </div>
                     <div class="mt-3">
                         <span class="text-uppercase opacity-75 small">Occasionally used</span>
                         <div>
                             <span class="fw-bold me-1">Devops</span>
-                            <span class="fst-italic fw-light">Docker swarm, OpenShift, AWS</span>
+                            <span class="fst-italic fw-light">Docker Swarm, OpenShift, AWS</span>
                         </div>
                         <div>
                             <span class="fw-bold me-1">Backend</span>

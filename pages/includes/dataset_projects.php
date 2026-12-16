@@ -2,6 +2,31 @@
 
 $projects = [
     [
+        'id' => 'bigpng',
+        'name' => 'BigPNG',
+        'year' => '2024',
+        'description' => "Un upscaler d'images PNG gratuit permettant d'agrandir des images sans perte de qualité. Utilise des modèles d'IA hébergé sur les GPU dans le cloud.",
+        'technologies' => [
+            'Symfony' => ['bg-dark', 'fa-brands fa-symfony'],
+            'Python' => ['bg-python', 'fa-brands fa-python'],
+        ],
+        'links' => [
+        ],
+    ],
+    [
+        'id' => 'surf',
+        'name' => 'Surf Wave Archive',
+        'year' => '2024',
+        'description' => "Une map qui historise la hauteur des vagues des spots de surf de la planète, pour trouver les meilleurs spots en fonction de la saison.",
+        'technologies' => [
+            'Symfony' => ['bg-dark', 'fa-brands fa-symfony'],
+            'Leaflet' => ['bg-leaflet', 'fa-solid fa-leaf'],
+        ],
+        'links' => [
+            'Site web' => ['fa-regular fa-external-link', 'https://surfwavearchive.doelia.fr/'],
+        ],
+    ],
+    [
         'id' => 'thefrenchtototte',
         'name' => 'The French Tototte',
         'year' => '2024',
