@@ -120,7 +120,7 @@
                         </li>
                         <li>
                             <span class="fst-italic fw-light">2023 -</span>
-                            <a href="https://stephanewouters.fr/pk/" class="text-hover-animated text-body fw-bold">Progress Knight: Remastered</a>
+                            <a href="https://pixandor.com/progress-knight/" class="text-hover-animated text-body fw-bold">Progress Knight: Remastered</a>
                             <span class="fst-italic fw-light">Mobile IDLE game</span>
                         </li>
                         <li>

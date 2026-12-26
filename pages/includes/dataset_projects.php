@@ -105,8 +105,9 @@ $projects = [
             'React native' => ['bg-react', 'fa-brands fa-react'],
         ],
         'links' => [
-            'iOS' => ['fa-brands fa-apple', 'https://stephanewouters.fr/pk'],
-            'Android' => ['fa-brands fa-android', 'https://stephanewouters.fr/pk'],
+            'Site web' => ['fa-regular fa-external-link', 'https://pixandor.com/progress-knight/'],
+            'iOS' => ['fa-brands fa-apple', 'https://apps.apple.com/app/apple-store/id6450839683?pt=117757204&ct=portfolio&mt=8'],
+            'Android' => ['fa-brands fa-android', 'https://play.google.com/store/apps/details?id=com.doelia.pkhd&referrer=utm_source%3Dstephanewouters.fr%26utm_medium%3Dwebsite%26utm_campaign%3Dportfolio'],
         ],
     ],
     [
